@@ -1,16 +1,24 @@
-## Hi there 👋
+# 💫 About Me:
+# Ahmed Gamal Mowad El-Bardisi<br><br>Hello — I'm **Ahmed Gamal Mowad El-Bardisi**.  <br>I pursue two independent professional tracks: **(1) AI & Machine Learning** and **(2) React Front-End Development**.  <br>> Important: These two areas are intentionally kept separate — I maintain distinct projects, repositories, tools, and workflows for each focus.<br><br>---<br><br>## 🔬 AI & Machine Learning — Profile<br><br>**Overview**  <br>I study and practice AI & Machine Learning with a focus on building reliable, reproducible models and applying rigorous data science methodology. I work primarily with Python-based toolchains and emphasize clean experimentation, robust evaluation, and ethical model design.<br><br>**Core Capabilities**<br>- Programming: Python (NumPy, pandas), Jupyter Notebooks for exploration and prototyping.  <br>- Modeling: scikit-learn, TensorFlow, PyTorch — supervised and unsupervised methods.  <br>- Tasks: classification, regression, clustering, basic NLP preprocessing, and computer vision experiments.  <br>- Data work: data cleansing, feature engineering, dataset versioning, cross-validation, and metrics analysis.  <br>- Practices: hyperparameter tuning, model validation, reproducibility (seed control, experiment logging), and result interpretation.  <br>- Deployment & Ops (intro): exposing models via simple APIs, basic model serialization, and lightweight inference pipelines.<br><br>**Typical Projects**<br>- End-to-end classification experiments with clear train/validation/test separation.  <br>- Exploratory data analysis projects demonstrating insights and feature importance.  <br>- Small research-style prototypes (notebooks) that document hypotheses, experiments, and conclusions.<br><br>---<br><br>## ⚛️ React Front-End Development — Profile<br><br>**Overview**  <br>I build modern, responsive user interfaces using React. I focus on component-driven design, accessibility, and performance — producing maintainable front-end codebases suitable for real projects and team collaboration.<br><br>**Core Capabilities**<br>- Web fundamentals: semantic HTML5, responsive CSS (Flexbox & Grid), and modern JavaScript (ES6+).  <br>- React: functional components, Hooks, state and effect patterns, component composition.  <br>- Routing & State: React Router, Context API; familiar with common state patterns and libraries.  <br>- UI & Styling: modular CSS approaches, CSS modules or utility frameworks, responsive layouts and accessibility (a11y) practices.  <br>- Tooling: Git, npm/yarn, build tools (Vite / Webpack), linters, and basic bundling workflows.  <br>- Testing & Quality: unit/integration testing mindset (Jest, React Testing Library), linting, and code reviews.  <br>- Performance: code-splitting, lazy loading, asset optimization, and measuring render costs.<br><br>**Typical Projects**<br>- Single-page applications (SPAs) with clean component hierarchies.  <br>- Reusable component libraries and design-system style work.  <br>- Interactive UI features with attention to UX and cross-browser reliability.<br><br>**Approach & Values**<br>- Small, testable components and clear prop contracts.  <br>- Well-documented components and README for each package or repo.  <br>- Prioritize accessibility and mobile-first responsive design.  <br>- Keep front-end repositories and deployment pipelines independent from AI/ML work.<br><br>---<br><br>## ⚖️ Work Organization & Collaboration<br><br>- **Separation of concerns:** AI/ML experiments and React front-end projects live in separate repositories and environments.  <br>- **Documentation-first:** every project has clear README, setup instructions, and usage examples.  <br>- **Open to feedback & collaboration:** I welcome code reviews, pairing, and mentorship to produce higher-quality work.  <br>- **Continuous learning:** I regularly update my skills through small projects, tutorials, and hands-on experimentation.<br><br>---<br><br>## 📫 Find & Collaborate<br>- **GitHub:** `https://github.com/AhmedGamal17-9`   <br>---<br><br>**Thank you for visiting my profile — if you want a shorter bio, a version with badges/icons for GitHub, or separate `AI` and `React` README templates, I can prepare those next.**<br>
 
-<!--
-**AhmedGamal17-9/AhmedGamal17-9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/people/Ahmed-Gamal/pfbid0mKc2aURK6C9TgRQVkGp6BwEAyByHUd4hAsqQJStxLSj4sCw3x4AaNrujw14brRiWl/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ahmed-al-bardisi-2984b8379) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=AhmedGamal17-9&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=AhmedGamal17-9&theme=shadow_red&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedGamal17-9&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=AhmedGamal17-9&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+[![](https://visitcount.itsvg.in/api?id=AhmedGamal17-9&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
